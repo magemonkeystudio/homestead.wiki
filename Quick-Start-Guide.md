@@ -30,7 +30,25 @@ types:
 
 ## Renting Un-Built regions
 These World Guard regions do not have anything built on them and will allow the player to build their own home.
+* This would be a world guard region that you create that has nothing prebuilt on it.
 
 ## Renting Pre-Built Regions
 These World Guard regions are for pre-built regions that you as the server owner have created. 
 * This could be a home, a castle, a hotel, etc
+
+## Creating Your Regions
+This works the same way whether you are using a pre-built region or an un-built region.
+
+### Cheat Sheet
+```yaml
+/region define <regionName>
+/region setparent <regionName> <regionParent>
+/house admin create <regionName> <deedType>
+
+# While looking at a signk, type
+/house admin sign <regionName>
+
+# While standing inside your region, type:
+/house admin sethome <regionName>
+/deed save
+```
