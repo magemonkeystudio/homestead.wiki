@@ -1,6 +1,5 @@
 ## Player Commands
 These commands are specifically designated for players
-## House Commands
 
 | Command                  | Description                                                                                           |
 |--------------------------|-------------------------------------------------------------------------------------------------------|
@@ -13,7 +12,6 @@ These commands are specifically designated for players
 | `/house home`             | Teleports the owner and members of the plot region to the plot's home location.                       |
 ## Admin Commands
 These commands can be sent by the player or by the console.
-## Homestead Commands
 
 | Command                                      | Description                                                                                      |
 |----------------------------------------------|--------------------------------------------------------------------------------------------------|
