@@ -1,26 +1,13 @@
 ## Player Commands
 These commands are specifically designated for players
-* **`/house add <player>`**
-  * This command allows players to share their plots with their friends.
-  * The player will become a member of the plot region in WorldGuard.
-  * The player will have access to the plot’s/house homecommand.
-* **`/house remove <player>`**
-  * This removes a player from from the owner’s plot region.
-* **/house players`**
-  * List the members of this plot region.
+## House Commands
 
-* **`/house sell <player> <price>`**
-  * This will send an offer to sell the plot to a player
-  * In order for the player to purchase, they will need to use the command /house buy <player> when they get the sell notification.
-
-* **`/house buy <player>`**
-  * Accepts the sell offer from a player selling their plot region.
-
-* **`/house list`**
-  * Shows a list of plot regions the player owns.
-
-* **`/house home`**
-  * Teleports the owner and members of the plot region to the plot’s home location.
-
-
-
+| Command                  | Description                                                                                           |
+|--------------------------|-------------------------------------------------------------------------------------------------------|
+| `/house add <player>`     | Allows players to share their plot with friends. Adds the player to the plot's WorldGuard region.      |
+| `/house remove <player>`  | Removes a player from the owner's plot region.                                                        |
+| `/house players`          | Lists the members of the plot region.                                                                 |
+| `/house sell <player> <price>` | Sends a plot sale offer to a player. The player must use `/house buy <player>` to accept the offer.|
+| `/house buy <player>`     | Accepts a sell offer from another player selling their plot region.                                   |
+| `/house list`             | Displays a list of plot regions the player owns.                                                      |
+| `/house home`             | Teleports the owner and members of the plot region to the plot's home location.                       |
