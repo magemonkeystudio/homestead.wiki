@@ -1,7 +1,7 @@
 ## Overview
 
-    [Getting Started]
-    [Quick Start Guide]
+    [Getting Started](Getting-Started)
+    [Quick Start Guide](Quick-Start-Guide)
 
 ## Administrative
 
