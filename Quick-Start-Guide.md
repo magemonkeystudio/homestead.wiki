@@ -5,7 +5,7 @@ In order to follow this guide you will need to have the following:
 * You will need to create at least 1 deed type.
   * You can use the following deed example for this guide, just copy it to your /plugins/homestead/deeds.yml folder.
   * Under **`enabled-worlds`** in the code below make sure you set the name of your world or this will not work.
-
+## Deed Example
 ```yaml
 enabled-worlds:
 - alleria
