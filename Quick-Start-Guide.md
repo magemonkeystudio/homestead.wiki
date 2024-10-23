@@ -1,0 +1,36 @@
+This guide will show you the basics of getting your first region setup for rent.  
+## Requirements
+In order to follow this guide you will need to have the following:
+* You will need world guard installed on your server.
+* You will need to create at least 1 deed type.
+  * You can use the following deed example for this guide, just copy it to your /plugins/homestead/deeds.yml folder.
+  * Under **`enabled-worlds`** in the code below make sure you set the name of your world or this will not work.
+
+```yaml
+enabled-worlds:
+- alleria
+types:
+  cottage:
+    display-name: '&1Cottage'
+    description:
+    - '&3A cottage'
+    friends: 10
+    tax: 100.0
+    drop-chance: 10.0
+    maximum-extension-time: 24
+    initial-extension-time: 24
+    extension-time: 24
+    limited-blocks:
+      chest: 10
+      smooth_brick:
+        data: 3
+        amount: 5
+    custom-data: -1
+```
+
+## Renting Un-Built regions
+These World Guard regions do not have anything built on them and will allow the player to build their own home.
+
+## Renting Pre-Built Regions
+These World Guard regions are for pre-built regions that you as the server owner have created. 
+* This could be a home, a castle, a hotel, etc
