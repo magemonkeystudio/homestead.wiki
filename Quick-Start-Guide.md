@@ -38,14 +38,21 @@ These World Guard regions are for pre-built regions that you as the server owner
 
 ## Creating Your Regions
 This works the same way whether you are using a pre-built region or an un-built region.
+* Use world guard to create a region.
 
 ### Cheat Sheet
+I keep this saved on my computer for setting up regions to rent quickly.
+* I copy/paste the region name for each command
+* I use a region parent in world guard
+  * This is so that I don't have to add add flags to every region
+  * This is optional
+* I set the deed type, in this guide we are using **`cottage`** for the **`<deedType>`**
 ```yaml
 /region define <regionName>
 /region setparent <regionName> <regionParent>
 /house admin create <regionName> <deedType>
 
-# While looking at a signk, type
+# While looking at a sign, type
 /house admin sign <regionName>
 
 # While standing inside your region, type:
